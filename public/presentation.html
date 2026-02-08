@@ -1,0 +1,141 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>AI DevOps Command Center - Pitch Deck</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/dracula.min.css">
+    <style>
+        .reveal h1,
+        .reveal h2,
+        .reveal h3 {
+            text-transform: none;
+        }
+
+        .reveal section img {
+            border: none;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
+        }
+
+        .accent {
+            color: #50fa7b;
+        }
+
+        .highlight-box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #bd93f9;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Title -->
+            <section>
+                <h3>AI DevOps Command Center</h3>
+                <p>Beyond Dashboards: The Future of <span class="accent">Incident Response</span></p>
+                <div style="font-size: 0.6em; margin-top: 50px; opacity: 0.7;">
+                    Created for Gen-UI Hackathon
+                </div>
+            </section>
+
+            <!-- Slide 2: The Problem -->
+            <section>
+                <h3>The Problem</h3>
+                <div style="text-align: left; font-size: 0.8em;">
+                    <p>❌ <strong>Dashboards are Noisy</strong>: Digging through 100+ charts to find one metric.</p>
+                    <p>❌ <strong>Context Switching</strong>: Juggling logs, metrics, and chat tools kills speed.</p>
+                    <p>❌ <strong>"Where is that graph?"</strong>: 70% of MTTR is just finding data.</p>
+                </div>
+            </section>
+
+            <!-- Slide 3: The Solution -->
+            <section>
+                <h3>The Solution</h3>
+                <div class="highlight-box">
+                    <h2 class="accent">Generative UI</h2>
+                    <p>Don't search for dashboards. <strong>Ask for them.</strong></p>
+                </div>
+                <p style="margin-top: 30px; font-size: 0.8em;">The interface builds itself based on your intent.</p>
+            </section>
+
+            <!-- Slide 4: Demo - System Health -->
+            <section>
+                <h4>Instant Visibility</h4>
+                <p style="font-size: 0.6em;">"Show production system health"</p>
+                <img src="Production-System-Health.png" style="max-height: 400px;">
+            </section>
+
+            <!-- Slide 5: Demo - Incident Timeline -->
+            <section>
+                <h4>Root Cause Analysis</h4>
+                <p style="font-size: 0.6em;">"Investigate the last outage"</p>
+                <img src="Investigate the last outage.png" style="max-height: 400px;">
+            </section>
+
+            <!-- Slide 6: Demo - Action Checklist -->
+            <section>
+                <h4>Safe Recovery</h4>
+                <p style="font-size: 0.6em;">"Create a rollback checklist"</p>
+                <img src="Rollback.png" style="max-height: 400px;">
+            </section>
+
+            <!-- Slide 7: Architecture -->
+            <section>
+                <h3>Under the Hood</h3>
+                <ul style="font-size: 0.8em;">
+                    <li><strong>Next.js 15</strong> (App Router)</li>
+                    <li><strong>Tambo SDK</strong> (Intent Parsing)</li>
+                    <li><strong>React Server Components</strong> (Generative UI)</li>
+                    <li><strong>Zod</strong> (Strict Type Safety)</li>
+                </ul>
+            </section>
+
+            <!-- Slide 7: Why It Wins -->
+            <section>
+                <h3>Why It Wins</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; font-size: 0.6em;">
+                    <div class="highlight-box">
+                        <strong class="accent">Zero-Config</strong>
+                        <p>No time spent building Dashboards.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <strong class="accent">Focus</strong>
+                        <p>Only shows what matters right now.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <strong class="accent">Safe</strong>
+                        <p>Interactive checklists ensure compliance.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 8: Closing -->
+            <section>
+                <h2>Thank You</h2>
+                <p class="accent">AI DevOps Command Center</p>
+                <p style="font-size: 0.6em;">github.com/your-repo</p>
+            </section>
+
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            controls: true,
+            progress: true,
+            center: true,
+            hash: true,
+            transition: 'slide'
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DevOps Command Center - Handout</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            margin: 0;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .slide {
+            background: white;
+            border: 1px solid #e2e8f0;
+            padding: 40px;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            page-break-inside: avoid;
+            page-break-after: always;
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #1e293b;
+            margin-top: 0;
+        }
+
+        .accent {
+            color: #6366f1;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+            border: 1px solid #cbd5e1;
+        }
+
+        .stat-box {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-size: 0.9em;
+            border-left: 4px solid #6366f1;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .slide {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 40px;
+                height: 100vh;
+                page-break-after: always;
+            }
+
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="no-print"
+        style="position: fixed; top: 10px; right: 10px; background: #6366f1; color: white; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.2);"
+        onclick="window.print()">
+        📄 Save as PDF
+    </div>
+
+    <!-- Slide 1 -->
+    <div class="slide">
+        <h1>AI DevOps Command Center</h1>
+        <h2 class="accent">Beyond Dashboards</h2>
+        <p>The Future of Incident Response</p>
+        <p style="margin-top: auto; font-size: 0.8em; color: #64748b;">Created for Gen-UI Hackathon</p>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <h2>The Problem</h2>
+        <div class="stat-box"><strong>Data Overload:</strong> Engineers dig through 100+ charts to find one metric.
+        </div>
+        <div class="stat-box"><strong>Context Switching:</strong> Juggling logs, metrics, and chat kills speed.</div>
+        <div class="stat-box"><strong>Lost Knowledge:</strong> "Where is that graph?" accounts for 70% of MTTR.</div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <h2>The Solution: <span class="accent">Generative UI</span></h2>
+        <h3>Don't search for dashboards. Ask for them.</h3>
+        <p>A smart interface that builds itself based on your intent.</p>
+        <div style="margin-top: 20px;">
+            <strong>Tech Stack:</strong>
+            <ul>
+                <li>Next.js 15 (App Router)</li>
+                <li>Tambo SDK (Intent Parsing)</li>
+                <li>Zod (Strict Type Safety)</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide">
+        <h2>Scenario A: Instant Visibility</h2>
+        <p><em>"Show production system health"</em></p>
+        <img src="Production-System-Health.png" alt="System Health">
+        <p class="stat-box">The AI generates live Status Cards showing only relevant metrics.</p>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="slide">
+        <h2>Scenario B: Root Cause Analysis</h2>
+        <p><em>"Investigate the last outage"</em></p>
+        <img src="Investigate the last outage.png" alt="Timeline">
+        <p class="stat-box">A visual timeline correlates alerts, failures, and recovery steps.</p>
+    </div>
+
+    <!-- Slide 6 -->
+    <div class="slide">
+        <h2>Scenario C: Safe Recovery</h2>
+        <p><em>"Create a rollback checklist"</em></p>
+        <img src="Rollback.png" alt="Rollback Checklist">
+        <p class="stat-box">Interactive checklists ensure compliance during high-stress incidents.</p>
+    </div>
+
+    <!-- Slide 7 -->
+    <div class="slide">
+        <h2>Why It Wins</h2>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="stat-box">
+                <strong>Zero-Config</strong><br>
+                No time spent building dashboards nobody uses.
+            </div>
+            <div class="stat-box">
+                <strong>Focus</strong><br>
+                Only shows what matters right now.
+            </div>
+            <div class="stat-box">
+                <strong>Professional</strong><br>
+                Dark-mode "Ops" aesthetic optimized for readability.
+            </div>
+            <div class="stat-box">
+                <strong>Safe</strong><br>
+                Interactive checklists ensure compliance.
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 8 -->
+    <div class="slide">
+        <div style="text-align: center; margin-top: auto; margin-bottom: auto;">
+            <h1 class="accent">Thank You</h1>
+            <h3>AI DevOps Command Center</h3>
+            <p>Ready to deploy.</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
